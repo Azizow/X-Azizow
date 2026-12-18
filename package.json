@@ -1,0 +1,13 @@
+{
+  "name": "x-azizow-whatsapp-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "X-Azizow WhatsApp bot using Meta's official WhatsApp Cloud API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
